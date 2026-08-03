@@ -1,0 +1,20 @@
+[
+  {
+    "teacher_id": 2,
+    "status": "Present",
+    "check_in_time": "2026-08-03T06:45:00Z",
+    "check_out_time": "2026-08-03T15:30:00Z",
+    "remarks": null,
+    "createdAt": "2026-08-03T06:45:00Z",
+    "updatedAt": "2026-08-03T06:45:00Z"
+  },
+  {
+    "teacher_id": 3,
+    "status": "Present",
+    "check_in_time": "2026-08-03T06:50:00Z",
+    "check_out_time": "2026-08-03T15:30:00Z",
+    "remarks": null,
+    "createdAt": "2026-08-03T06:50:00Z",
+    "updatedAt": "2026-08-03T06:50:00Z"
+  }
+]

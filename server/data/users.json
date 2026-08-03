@@ -1,0 +1,50 @@
+[
+  {
+    "email": "admin@gmail.com",
+    "password": "123456",
+    "full_name" : "admin",
+    "role": "Admin",
+    "place_of_birth": "Jakarta",
+    "birth_date": "1990-05-12",
+    "nik": "3175011205900001",
+    "address": "Jl. Merdeka No. 1",
+    "position": "Administrator",
+    "work_unit": "Administration",
+    "no_sk": "SK-ADM-001",
+    "last_login_at": "2026-08-03T08:00:00Z",
+    "createdAt": "2026-08-03T08:00:00Z",
+    "updatedAt": "2026-08-03T08:00:00Z"
+  },
+  {
+    "email": "staff@gmail.com",
+    "password": "123456",
+    "full_name" : "staff",
+    "role": "Staff",
+    "place_of_birth": "Bandung",
+    "birth_date": "1987-11-10",
+    "nik": "3273011011870002",
+    "address": "Jl. Melati No. 15",
+    "position": "Teacher",
+    "work_unit": "Mathematics",
+    "no_sk": "SK-GURU-001",
+    "last_login_at": "2026-08-02T07:30:00Z",
+    "createdAt": "2026-08-03T08:00:00Z",
+    "updatedAt": "2026-08-03T08:00:00Z"
+  },
+  {
+    "email": "teacher2@gmail.com",
+    "password": "123456",
+    "full_name" : "staff_1",
+    "role": "Staff",
+    "place_of_birth": "Yogyakarta",
+    "birth_date": "1985-03-18",
+    "nik": "3402011803850003",
+    "address": "Jl. Kenanga No. 20",
+    "position": "Teacher",
+    "work_unit": "Science",
+    "no_sk": "SK-GURU-002",
+    "last_login_at": "2026-08-02T07:40:00Z",
+    "createdAt": "2026-08-03T08:00:00Z",
+    "updatedAt": "2026-08-03T08:00:00Z"
+  }
+]

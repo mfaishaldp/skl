@@ -1,0 +1,22 @@
+[
+  {
+    "student_id": 1,
+    "teacher_id": 2,
+    "status": "Present",
+    "check_in_time": "2026-08-03T07:00:00Z",
+    "check_out_time": "2026-08-03T14:30:00Z",
+    "remarks": null,
+    "createdAt": "2026-08-03T07:00:00Z",
+    "updatedAt": "2026-08-03T07:00:00Z"
+  },
+  {
+    "student_id": 2,
+    "teacher_id": 2,
+    "status": "Late",
+    "check_in_time": "2026-08-03T07:20:00Z",
+    "check_out_time": "2026-08-03T14:30:00Z",
+    "remarks": "Traffic",
+    "createdAt": "2026-08-03T07:20:00Z",
+    "updatedAt": "2026-08-03T07:20:00Z"
+  }
+]

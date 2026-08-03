@@ -4,7 +4,7 @@ const signToken = (payload) => {
     return jwt.sign(payload, process.env.JWT_SECRET,{expiresIn : '2d'});
 }
 
-const verifyToken = () => {
+const verifyToken = (token) => {
     return jwt.verify(token, process.env.JWT_SECRET);
 }
 
